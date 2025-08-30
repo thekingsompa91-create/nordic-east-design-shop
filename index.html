@@ -6,9 +6,14 @@
     <title>Nordic East Design - Exklusiv Skandinavisk Heminredning</title>
     <meta name="description" content="Upptäck Nordic East Design - Din destination för exklusiv skandinavisk heminredning. Handplockade designmöbler och inredningsdetaljer för det moderna hemmet." />
     <meta name="author" content="Nordic East Design" />
+    
+    <!-- Preconnect to font providers for faster loading -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Preload critical fonts to reduce render-blocking -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Inter:wght@300;400;500;600&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Inter:wght@300;400;500;600&display=swap"></noscript>
 
     <meta property="og:title" content="Nordic East Design - Exklusiv Skandinavisk Heminredning" />
     <meta property="og:description" content="Handplockade designmöbler och inredningsdetaljer för det moderna hemmet" />
