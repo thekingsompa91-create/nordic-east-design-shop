@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import vasesImage from "@/assets/category-vases.jpg";
 import lightingImage from "@/assets/category-lighting.jpg";
 import textilesImage from "@/assets/category-textiles.jpg";
@@ -8,25 +9,29 @@ const categories = [
     title: "Möbler",
     description: "Tidlösa designmöbler",
     image: furnitureImage,
-    count: "240+ produkter"
+    count: "240+ produkter",
+    slug: "mobler"
   },
   {
     title: "Belysning",
     description: "Skapa rätt stämning",
     image: lightingImage,
-    count: "180+ produkter"
+    count: "180+ produkter",
+    slug: "belysning"
   },
   {
     title: "Textilier",
     description: "Mjuka accenter",
     image: textilesImage,
-    count: "320+ produkter"
+    count: "320+ produkter",
+    slug: "textilier"
   },
   {
     title: "Dekoration",
     description: "Personlig touch",
     image: vasesImage,
-    count: "150+ produkter"
+    count: "150+ produkter",
+    slug: "dekoration"
   }
 ];
 
@@ -45,9 +50,10 @@ const Categories = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {categories.map((category, index) => (
-            <div
+            <Link
+              to={`/kategori/${category.slug}`}
               key={category.title}
-              className="group cursor-pointer animate-fade-up"
+              className="group cursor-pointer animate-fade-up block"
               style={{ animationDelay: `${index * 100}ms` }}
             >
               <div className="relative overflow-hidden rounded-sm bg-muted aspect-square">
@@ -69,7 +75,7 @@ const Categories = () => {
                   {category.description}
                 </p>
               </div>
-            </div>
+            </Link>
           ))}
         </div>
       </div>

@@ -1,6 +1,7 @@
 import { Menu, Search, ShoppingBag, User } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { Link } from "react-router-dom";
 import Logo from "@/components/Logo";
 
 const Header = () => {
@@ -17,63 +18,63 @@ const Header = () => {
             </SheetTrigger>
             <SheetContent side="left" className="w-[300px] bg-background">
               <nav className="flex flex-col space-y-6 mt-8">
-                <a href="#" className="text-lg font-light hover:text-accent transition-colors">
+                <Link to="/" className="text-lg font-light hover:text-accent transition-colors">
                   Nyheter
-                </a>
-                <a href="#" className="text-lg font-light hover:text-accent transition-colors">
+                </Link>
+                <Link to="/kategori/mobler" className="text-lg font-light hover:text-accent transition-colors">
                   Möbler
-                </a>
-                <a href="#" className="text-lg font-light hover:text-accent transition-colors">
+                </Link>
+                <Link to="/kategori/belysning" className="text-lg font-light hover:text-accent transition-colors">
                   Belysning
-                </a>
-                <a href="#" className="text-lg font-light hover:text-accent transition-colors">
+                </Link>
+                <Link to="/kategori/textilier" className="text-lg font-light hover:text-accent transition-colors">
                   Textilier
-                </a>
-                <a href="#" className="text-lg font-light hover:text-accent transition-colors">
+                </Link>
+                <Link to="/kategori/dekoration" className="text-lg font-light hover:text-accent transition-colors">
                   Dekoration
-                </a>
-                <a href="#" className="text-lg font-light hover:text-accent transition-colors">
+                </Link>
+                <Link to="/" className="text-lg font-light hover:text-accent transition-colors">
                   Varumärken
-                </a>
-                <a href="#" className="text-lg font-light hover:text-accent transition-colors">
+                </Link>
+                <Link to="/" className="text-lg font-light hover:text-accent transition-colors">
                   Rea
-                </a>
+                </Link>
               </nav>
             </SheetContent>
           </Sheet>
 
           {/* Desktop Navigation */}
           <nav className="hidden lg:flex items-center space-x-8">
-            <a href="#" className="text-sm font-light tracking-wide hover:text-accent transition-colors">
+            <Link to="/" className="text-sm font-light tracking-wide hover:text-accent transition-colors">
               NYHETER
-            </a>
-            <a href="#" className="text-sm font-light tracking-wide hover:text-accent transition-colors">
+            </Link>
+            <Link to="/kategori/mobler" className="text-sm font-light tracking-wide hover:text-accent transition-colors">
               MÖBLER
-            </a>
-            <a href="#" className="text-sm font-light tracking-wide hover:text-accent transition-colors">
+            </Link>
+            <Link to="/kategori/belysning" className="text-sm font-light tracking-wide hover:text-accent transition-colors">
               BELYSNING
-            </a>
-            <a href="#" className="text-sm font-light tracking-wide hover:text-accent transition-colors">
+            </Link>
+            <Link to="/kategori/textilier" className="text-sm font-light tracking-wide hover:text-accent transition-colors">
               TEXTILIER
-            </a>
+            </Link>
           </nav>
 
           {/* Logo */}
-          <div className="absolute left-1/2 transform -translate-x-1/2">
+          <Link to="/" className="absolute left-1/2 transform -translate-x-1/2">
             <Logo />
-          </div>
+          </Link>
 
           {/* Desktop Navigation Right */}
           <nav className="hidden lg:flex items-center space-x-8">
-            <a href="#" className="text-sm font-light tracking-wide hover:text-accent transition-colors">
+            <Link to="/kategori/dekoration" className="text-sm font-light tracking-wide hover:text-accent transition-colors">
               DEKORATION
-            </a>
-            <a href="#" className="text-sm font-light tracking-wide hover:text-accent transition-colors">
+            </Link>
+            <Link to="/" className="text-sm font-light tracking-wide hover:text-accent transition-colors">
               VARUMÄRKEN
-            </a>
-            <a href="#" className="text-sm font-light tracking-wide hover:text-accent transition-colors">
+            </Link>
+            <Link to="/" className="text-sm font-light tracking-wide hover:text-accent transition-colors">
               REA
-            </a>
+            </Link>
           </nav>
 
           {/* Actions */}
